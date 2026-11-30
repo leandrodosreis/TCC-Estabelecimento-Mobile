@@ -1,6 +1,5 @@
 package com.example.ecoleta_estabelecimento.components.navigation
 
-import android.graphics.drawable.Drawable
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -17,10 +16,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.List
-import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -215,7 +211,7 @@ fun BarraNavegacaoInferior(
         ) {
             // Navega para Home
             ItemNavegacaoInferior(
-                titulo = "Home",
+                titulo = "Início",
                 selecionado = rotaAtual == "home",
                 iconeVetorial = Icons.Default.Home,
                 onClick = {
